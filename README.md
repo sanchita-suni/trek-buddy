@@ -122,6 +122,9 @@ Packets aren't encrypted. Anyone running this firmware with the same group ID ca
 
 <!-- TEAM: names and links to be added -->
 - Sanchita Sunil ([GitHub](https://github.com/sanchita-suni) · [LinkedIn](https://www.linkedin.com/in/sanchita-sunil))
+- Manasa K ([GitHub](https://github.com/ManasaKYadav) · [LinkedIn](https://www.linkedin.com/in/manasak28/))
+- Sudev S ([GitHub](https://github.com/sudevsuresh) · [LinkedIn](https://www.linkedin.com/in/sudev-s-841227206/))
+- Mukil Skanda ([GitHub](https://github.com/Mukilskanda) · [LinkedIn]())
 
 ## License
 
