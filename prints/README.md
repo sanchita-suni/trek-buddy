@@ -61,3 +61,9 @@ Only the shell and lid changed. The button caps and USB plug are identical to v2
 - The screw boss at the GPS end moved from the centre of the end wall to the corner. It is now a short 12 mm boss hanging off the walls with a 45° cone under it, so it still prints without supports. This leaves the end wall free for the GPS antenna. The lid's screw hole moved to match.
 - The screw pilot holes are 11 mm deep instead of 12 mm.
 - A new U-shaped rib frame on the inside of the GPS end wall holds a 25 × 25 mm GPS patch antenna.
+
+## License
+
+Copyright 2026 Sanchita Sunil and the Trek Buddy team.
+
+The files in this folder (STL, STEP and the CadQuery source) are licensed under the CERN Open Hardware Licence Version 2 – Permissive (CERN-OHL-P v2). The full text is in [`LICENSE`](LICENSE). The rest of the repository's code is under the MIT License (see the [main README](../README.md#license)).

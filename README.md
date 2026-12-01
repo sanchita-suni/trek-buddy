@@ -1,5 +1,7 @@
 # Trek Buddy
 
+[![Radar tests](https://github.com/sanchita-suni/trek-buddy/actions/workflows/radar-tests.yml/badge.svg)](https://github.com/sanchita-suni/trek-buddy/actions/workflows/radar-tests.yml)
+
 Off-grid location sharing and SOS pendants for trekking groups, for places with no mobile network.
 
 Each trekker wears a small pendant. The pendants share their GPS positions with each other over LoRa radio, and every pendant relays what it hears, so the group forms a small mesh. Holding the button for 3 s sends an SOS, and every other pendant vibrates. A phone paired with a pendant over Bluetooth shows a compass radar with the distance and direction to everyone in the group, and it works fully offline.
@@ -120,3 +122,10 @@ Packets aren't encrypted. Anyone running this firmware with the same group ID ca
 
 <!-- TEAM: names and links to be added -->
 - Sanchita Sunil ([GitHub](https://github.com/sanchita-suni) · [LinkedIn](https://www.linkedin.com/in/sanchita-sunil))
+
+## License
+
+- **Code:** the pendant firmware ([`pendant/`](pendant/)) and the radar app ([`radar/`](radar/)) are under the [MIT License](LICENSE).
+- **Hardware:** the enclosure files in [`prints/`](prints/) (STL, STEP and the CadQuery source `trek_case_v2.py`) are under the [CERN Open Hardware Licence Version 2 – Permissive](prints/LICENSE) (CERN-OHL-P v2).
+
+Copyright 2026 Sanchita Sunil and the Trek Buddy team.
