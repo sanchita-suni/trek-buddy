@@ -4,6 +4,8 @@ Off-grid location sharing and SOS pendants for trekking groups, for places with 
 
 Each trekker wears a small pendant. The pendants share their GPS positions with each other over LoRa radio, and every pendant relays what it hears, so the group forms a small mesh. Holding the button for 3 s sends an SOS, and every other pendant vibrates. A phone paired with a pendant over Bluetooth shows a compass radar with the distance and direction to everyone in the group, and it works fully offline.
 
+Built by a team of 4 for the IoT elective at PES University (2026).
+
 **Phone app:** https://sanchita-suni.github.io/trek-buddy/radar/ (Android, Chrome)
 
 <p align="center"><img src="prints/v2.1/trek_pendant_v2/trek_v2_preview.png" alt="Trek Buddy pendant case v2.1" width="420"></p>
@@ -108,3 +110,8 @@ The lid snaps on, with optional M2 self-tapping screws. To change the dimensions
 This is a hobby project, not a certified emergency device. It doesn't replace telling someone your route, carrying a map, or a satellite messenger on serious expeditions. Test the range and SOS with your group before relying on them.
 
 Packets aren't encrypted. Anyone running this firmware with the same group ID can read them.
+
+## Team
+
+<!-- TEAM: names and links to be added -->
+- Sanchita Sunil ([GitHub](https://github.com/sanchita-suni) · [LinkedIn](https://www.linkedin.com/in/sanchita-sunil))
