@@ -17,6 +17,7 @@ radar/
 ├── manifest.webmanifest   PWA manifest
 ├── icons/                 icon-192.png, icon-512.png (made by tools/make-icons.mjs)
 ├── tools/make-icons.mjs   regenerates the icons, no dependencies
+├── tools/capture-media.mjs  regenerates the README screenshots and GIF (headless Chrome/Edge + ffmpeg)
 └── tests/
     ├── core.test.mjs      node --test: parser, dedupe, haversine, bearing, formatting
     └── smoke.mjs          headless Chrome/Edge run of ?demo=1, checks for console errors
@@ -46,7 +47,7 @@ Open `index.html?demo=1`, or tap **Demo mode** at the bottom of the page. The de
 | 12 s | Trekker 3 sends one packet with the **NO GPS FIX** flag. Its position doesn't move |
 | 20 s to 60 s | Trekker 2 raises **SOS**, then clears it |
 
-Add `&speed=4` to run the timeline four times faster.
+Add `&speed=4` to run the timeline four times faster. Add `&shots=1` to hide the compass hint; this is only used for the README screenshots, which `node tools/capture-media.mjs` regenerates (needs ffmpeg).
 
 ## Tests
 
