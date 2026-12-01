@@ -14,9 +14,8 @@ Each trekker wears a small pendant. The pendants share their GPS positions with 
 |------|------------|
 | [`pendant/pendant.ino`](pendant/pendant.ino) | Pendant firmware for the XIAO nRF52840 with a Wio-SX1262 LoRa radio |
 | [`radar/`](radar/) | **Trek Buddy Radar**, the offline phone app (PWA, Web Bluetooth). See [`radar/README.md`](radar/README.md) |
-| [`prints/v2.1/`](prints/v2.1/trek_pendant_v2/) | Current enclosure: STL files, STEP file and the parametric CadQuery source (`trek_case_v2.py`) |
-| [`prints/v2/`](prints/v2/trek_pendant_v2/) | Previous v2 enclosure (kept for reference) |
-| [`prints/*.stl`](prints/) | First (v1) enclosure |
+| [`prints/v2.1/`](prints/v2.1/trek_pendant_v2/) | Current enclosure: STL files, STEP file and the parametric CadQuery source (`trek_case_v2.py`). See [`prints/README.md`](prints/README.md) for print settings and version history |
+| [`prints/archive/`](prints/archive/) | Earlier enclosures: [v1](prints/archive/v1/) and [v2](prints/archive/v2/trek_pendant_v2/), kept for reference |
 | [`docs/build-manual.md`](docs/build-manual.md) | Full build manual: parts list, wiring, assembly, testing, safety. Also as the original [Word file](docs/Trek_Buddies_Build_Manual.docx) |
 
 ## How it works
@@ -44,7 +43,7 @@ Typical LoRa range is 1–3 km on open trail and 5 km or more with line of sight
 - 3.7 V LiPo battery (500–800 mAh), charged by the XIAO's built-in charger
 - Push button on `D0` (to GND, using the internal pull-up)
 - 10 mm coin vibration motor, driven through an NPN transistor (with flyback diode) from the NFC1 pad (`P0.09`). The firmware converts the NFC pads to normal GPIO on first boot.
-- 3D-printed case (see `prints/`)
+- 3D-printed case (see [`prints/`](prints/))
 
 The full parts list with prices, the circuit diagram and assembly steps are in the [build manual](docs/build-manual.md).
 
@@ -75,13 +74,13 @@ See [`radar/README.md`](radar/README.md) for testing and local development.
 
 ## Printing the case
 
-Use the files in `prints/v2.1/trek_pendant_v2/`: `trek_v2_shell.stl`, `trek_v2_lid.stl`, a button cap (three stem lengths, pick the one that fits your button) and `trek_v2_usb_plug.stl`. No supports are needed:
+Use the files in [`prints/v2.1/trek_pendant_v2/`](prints/v2.1/trek_pendant_v2/): `trek_v2_shell.stl`, `trek_v2_lid.stl`, a button cap (three stem lengths, pick the one that fits your button) and `trek_v2_usb_plug.stl`. No supports are needed:
 
 - shell: open side up
 - lid: outer face down
 - caps and USB plug: flange down
 
-The lid snaps on, with optional M2 self-tapping screws. To change the dimensions, edit the measurements at the top of `trek_case_v2.py` and re-export with CadQuery.
+The lid snaps on, with optional M2 self-tapping screws. To change the dimensions, edit the measurements at the top of `trek_case_v2.py` and re-export with CadQuery. The version history is in [`prints/README.md`](prints/README.md).
 
 ## Status
 
