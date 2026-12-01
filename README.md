@@ -17,7 +17,7 @@ Each trekker wears a small pendant. The pendants share their GPS positions with 
 | [`prints/v2.1/`](prints/v2.1/trek_pendant_v2/) | Current enclosure: STL files, STEP file and the parametric CadQuery source (`trek_case_v2.py`) |
 | [`prints/v2/`](prints/v2/trek_pendant_v2/) | Previous v2 enclosure (kept for reference) |
 | [`prints/*.stl`](prints/) | First (v1) enclosure |
-| [`Trek_Buddies_Build_Manual.docx`](Trek_Buddies_Build_Manual.docx) | Full build manual: parts list, wiring, assembly, testing, safety |
+| [`docs/build-manual.md`](docs/build-manual.md) | Full build manual: parts list, wiring, assembly, testing, safety. Also as the original [Word file](docs/Trek_Buddies_Build_Manual.docx) |
 
 ## How it works
 
@@ -46,7 +46,7 @@ Typical LoRa range is 1–3 km on open trail and 5 km or more with line of sight
 - 10 mm coin vibration motor, driven through an NPN transistor (with flyback diode) from the NFC1 pad (`P0.09`). The firmware converts the NFC pads to normal GPIO on first boot.
 - 3D-printed case (see `prints/`)
 
-The full parts list with prices, the circuit diagram and assembly steps are in the build manual.
+The full parts list with prices, the circuit diagram and assembly steps are in the [build manual](docs/build-manual.md).
 
 ## Flashing the firmware
 
