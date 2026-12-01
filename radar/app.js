@@ -836,6 +836,8 @@ if (DEMO) {
   el.demoLink.textContent = 'Exit demo';
   el.demoLink.href = location.pathname;
   el.clearBtn.hidden = true;
+  // ?demo=1&shots=1 hides the compass hint for README screenshots (headless browsers have no compass)
+  if (params.get('shots') === '1') el.hint.hidden = true;
 }
 
 loadSaved();

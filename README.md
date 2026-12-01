@@ -8,7 +8,12 @@ Built by a team of 4 for the IoT elective at PES University (2026).
 
 **Phone app:** https://sanchita-suni.github.io/trek-buddy/radar/ (Android, Chrome)
 
-<p align="center"><img src="prints/v2.1/trek_pendant_v2/trek_v2_preview.png" alt="Trek Buddy pendant case v2.1" width="420"></p>
+<table>
+  <tr>
+    <td align="center" valign="middle"><img src="prints/v2.1/trek_pendant_v2/trek_v2_preview.png" alt="Render of the Trek Buddy pendant case v2.1" width="520"><br><sub>Pendant case (v2.1 render)</sub></td>
+    <td align="center" valign="middle"><img src="docs/images/radar-demo.gif" alt="Trek Buddy Radar in demo mode: two trekkers on the compass radar, then an SOS banner for Trekker 2" width="230"><br><sub>Phone radar, demo mode</sub></td>
+  </tr>
+</table>
 
 ## What's in this repo
 
