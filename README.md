@@ -4,7 +4,7 @@
 
 Off-grid location sharing and SOS pendants for trekking groups, for places with no mobile network.
 
-Each trekker wears a small pendant. The pendants share their GPS positions with each other over LoRa radio, and every pendant relays what it hears, so the group forms a small mesh. Holding the button for 3 s sends an SOS, and every other pendant vibrates. A phone paired with a pendant over Bluetooth shows a compass radar with the distance and direction to everyone in the group, and it works fully offline.
+Each trekker wears a small pendant. The pendants share their GPS positions with each other over LoRa radio, and every pendant relays what it hears, so the group can form a small mesh. Holding the button for 3 s sends an SOS, and every other pendant vibrates. A phone paired with a pendant over Bluetooth shows a compass radar with the distance and direction to everyone in the group, and it works fully offline.
 
 Built by a team of 4 for the IoT elective at PES University (2026).
 
@@ -42,7 +42,7 @@ Built by a team of 4 for the IoT elective at PES University (2026).
 - **SOS:** a 3 s button hold, or a hold on the phone app's SOS button, sends an SOS every 5 s until another pendant acknowledges it. The SOS flag then stays on that pendant's packets until it's cancelled with another 3 s hold. Other pendants vibrate every 8 s until the SOS ends. A short press silences the alert.
 - **Bluetooth:** the pendant forwards every packet it sends or receives to the paired phone, and the phone can start or cancel SOS. The protocol is documented in [`radar/README.md`](radar/README.md#bluetooth-protocol-from-the-pendant-firmware).
 
-With these radio settings, LoRa typically reaches 1–3 km on open trail and 5 km or more with line of sight. These are typical figures for LoRa at these settings, not measured with these pendants yet. Dense forest, gorges and ridges cut the range a lot, and relaying is meant to fill those gaps. A measured range test is planned.
+Expected range is 1–3 km on open trail and 5 km or more with line of sight. These are typical LoRa figures for these radio settings, not measured with these pendants yet. Dense forest, gorges and ridges cut the range a lot, and relaying is meant to fill those gaps. A measured range test is planned.
 
 ## Hardware (per pendant)
 
@@ -110,7 +110,7 @@ The lid snaps on, with optional M2 self-tapping screws. To change the dimensions
 - base-camp LoRa-to-MQTT gateway (described in the build manual)
 - Node-RED dashboard (described in the build manual)
 
-**Power:** the pendants currently run from USB. GPS, LoRa receive and Bluetooth are always on, so once the battery is added, battery life will need measuring and power saving will be needed, starting with GPS duty-cycling.
+**Power:** the pendants currently run from USB. GPS, LoRa receive and Bluetooth are always on, so once the battery is added, battery life will need measuring, along with power saving (starting with GPS duty-cycling).
 
 ## Safety
 
