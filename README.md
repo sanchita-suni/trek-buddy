@@ -29,18 +29,18 @@ Each trekker wears a small pendant. The pendants share their GPS positions with 
 ```
 
 - **LoRa (865–867 MHz, India's licence-free band):** each pendant broadcasts its position every 30 s. Settings are SF9, 125 kHz bandwidth, 20 dBm.
-- **Mesh:** every pendant re-broadcasts packets it hasn't seen before, up to 3 hops, with a short random delay to reduce collisions.
+- **Mesh:** every pendant re-broadcasts packets it hasn't seen before, up to 3 hops, with a short random delay to reduce collisions. So far this has been tested with 2 pendants: direct links and duplicate suppression are tested, but relaying over more than one hop isn't yet.
 - **SOS:** a 3 s button hold, or a hold on the phone app's SOS button, sends an SOS every 5 s until another pendant acknowledges it. The SOS flag then stays on that pendant's packets until it's cancelled with another 3 s hold. Other pendants vibrate every 8 s until the SOS ends. A short press silences the alert.
 - **Bluetooth:** the pendant forwards every packet it sends or receives to the paired phone, and the phone can start or cancel SOS. The protocol is documented in [`radar/README.md`](radar/README.md#bluetooth-protocol-from-the-pendant-firmware).
 
-Typical LoRa range is 1–3 km on open trail and 5 km or more with line of sight. Dense forest, gorges and ridges cut it a lot, and the relaying helps fill those gaps.
+With these radio settings, LoRa typically reaches 1–3 km on open trail and 5 km or more with line of sight. These are typical figures for LoRa at these settings, not measured with these pendants yet. Dense forest, gorges and ridges cut the range a lot, and relaying is meant to fill those gaps. A measured range test is planned.
 
 ## Hardware (per pendant)
 
 - Seeed XIAO nRF52840, with the Wio-SX1262 for XIAO LoRa radio (868 MHz variant, which is tuned for the 865–867 MHz band)
 - GPS module on `Serial1` at 9600 baud
 - 868 MHz antenna (U.FL)
-- 3.7 V LiPo battery (500–800 mAh), charged by the XIAO's built-in charger
+- 3.7 V LiPo battery (500–800 mAh), charged by the XIAO's built-in charger (planned; the pendants currently run from USB)
 - Push button on `D0` (to GND, using the internal pull-up)
 - 10 mm coin vibration motor, driven through an NPN transistor (with flyback diode) from the NFC1 pad (`P0.09`). The firmware converts the NFC pads to normal GPIO on first boot.
 - 3D-printed case (see [`prints/`](prints/))
@@ -84,19 +84,27 @@ The lid snaps on, with optional M2 self-tapping screws. To change the dimensions
 
 ## Status
 
-**Working:**
+**Working (tested with 2 pendants):**
 - LoRa location sharing
-- 3-hop relay with duplicate suppression
+- relaying with duplicate suppression (direct links only so far; multi-hop relaying isn't tested yet)
 - SOS with acknowledgement and cancel
 - vibration alerts
 - Bluetooth link
 - offline phone radar app
 
-**Planned (described in the build manual, not in this repo yet):**
-- fall detection (the packet already has a flag reserved for it)
-- base-camp LoRa-to-MQTT gateway
-- Node-RED dashboard
+**Planned:**
+- measured range test
+- battery and power saving
+- firmware robustness: non-blocking alerts and relays, a stale-GPS check, automatic node IDs
+- redesigned enclosure
+- fall detection (described in the build manual; the packet already has a flag reserved for it)
+- base-camp LoRa-to-MQTT gateway (described in the build manual)
+- Node-RED dashboard (described in the build manual)
+
+**Power:** the pendants currently run from USB. GPS, LoRa receive and Bluetooth are always on, so once the battery is added, battery life will need measuring and power saving will be needed, starting with GPS duty-cycling.
 
 ## Safety
 
 This is a hobby project, not a certified emergency device. It doesn't replace telling someone your route, carrying a map, or a satellite messenger on serious expeditions. Test the range and SOS with your group before relying on them.
+
+Packets aren't encrypted. Anyone running this firmware with the same group ID can read them.
